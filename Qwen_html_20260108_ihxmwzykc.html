@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PRISM HOLDINGS - Unidad 01: Plan de Mercadeo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+    }
+
+    body {
+      background-color: #000;
+      padding: 2rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 10px #50C878, 0 0 20px #50C878, 0 0 30px #50C878;
+    }
+
+    .director {
+      font-style: italic;
+      margin-bottom: 2rem;
+      color: #aaa;
+    }
+
+    .kotler-quote {
+      font-size: 1.6rem;
+      margin: 2.5rem 0;
+      line-height: 1.4;
+      text-shadow: 0 0 8px rgba(80, 200, 120, 0.6);
+    }
+
+    .marketing-mix {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin: 2.5rem 0;
+    }
+
+    .p-item {
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px solid #50C878;
+      border-radius: 8px;
+      padding: 1.2rem;
+      box-shadow: 0 0 10px rgba(80, 200, 120, 0.3);
+    }
+
+    .p-item h3 {
+      color: #50C878;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Animated Bar Chart */
+    .chart-container {
+      margin: 2.5rem 0;
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-end;
+      height: 200px;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 8px;
+    }
+
+    .bar {
+      width: 50px;
+      background: #50C878;
+      border-radius: 4px 4px 0 0;
+      animation: growBar 1.5s ease-out forwards;
+      opacity: 0;
+    }
+
+    .bar:nth-child(1) { animation-delay: 0.2s; height: 60%; }
+    .bar:nth-child(2) { animation-delay: 0.4s; height: 80%; }
+    .bar:nth-child(3) { animation-delay: 0.6s; height: 100%; }
+
+    @keyframes growBar {
+      from { height: 0; opacity: 0; }
+      to { height: var(--target-height); opacity: 1; }
+    }
+
+    .chart-labels {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-btn {
+      display: inline-block;
+      background: #50C878;
+      color: #000;
+      font-weight: bold;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      margin: 2rem 0;
+      box-shadow: 0 0 15px #50C878, 0 0 30px rgba(80, 200, 120, 0.5);
+      transition: all 0.3s ease;
+    }
+
+    .whatsapp-btn:hover {
+      background: #3ca863;
+      box-shadow: 0 0 20px #50C878, 0 0 40px rgba(80, 200, 120, 0.8);
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.95rem;
+      color: #50C878;
+      text-shadow: 0 0 6px rgba(80, 200, 120, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Unidad 01: Plan de Mercadeo</h1>
+    <p class="director">Director: Juan David Guecha • El Muelle, Bogotá</p>
+
+    <blockquote class="kotler-quote">
+      “El marketing no es el arte de vender lo que uno hace, sino de saber qué hacer.” – Philip Kotler
+    </blockquote>
+
+    <div class="marketing-mix">
+      <div class="p-item">
+        <h3>Producto</h3>
+        <p>Soluciones integrales de mercadeo basadas en datos reales del mercado local.</p>
+      </div>
+      <div class="p-item">
+        <h3>Precio</h3>
+        <p>Modelos flexibles adaptados al tamaño y necesidades de tu negocio en Engativá.</p>
+      </div>
+      <div class="p-item">
+        <h3>Plaza</h3>
+        <p>Presencia digital + estrategias hiperlocales para atraer clientes cercanos.</p>
+      </div>
+      <div class="p-item">
+        <h3>Promoción</h3>
+        <p>Campañas con ROI medible usando redes, Google Maps y mensajería directa.</p>
+      </div>
+    </div>
+
+    <h2 style="margin: 2rem 0 1rem;">Crecimiento de Ventas con PRISM</h2>
+    <div class="chart-container">
+      <div class="bar" style="--target-height: 60%;"></div>
+      <div class="bar" style="--target-height: 80%;"></div>
+      <div class="bar" style="--target-height: 100%;"></div>
+    </div>
+    <div class="chart-labels">
+      <span>Antes</span>
+      <span>+3 meses</span>
+      <span>+6 meses</span>
+    </div>
+
+    <a href="https://wa.me/573212529074?text=Juan%20David%2C%20quiero%20mi%20Diagn%C3%B3stico%20de%20Mercado" 
+       class="whatsapp-btn" target="_blank">
+      Juan David, quiero mi Diagnóstico de Mercado
+    </a>
+
+    <footer>
+      Potenciando el comercio de Engativá con Ingeniería de Mercados
+    </footer>
+  </div>
+</body>
+</html>
